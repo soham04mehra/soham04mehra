@@ -249,7 +249,5 @@ I write about technology, engineering, and the ideas behind the systems we build
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/OBSIDIAN-080A0E?style=flat-square&labelColor=080A0E&color=080A0E" />
-<img src="https://img.shields.io/badge/CHAMPAGNE-E8C98A?style=flat-square&labelColor=080A0E&color=E8C98A" />
 
 </div>
