@@ -7,19 +7,19 @@
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/soham-mehra-b5360a375/">
-<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=linkedin&logoColor=E8C98A" height="32" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-080A0E?style=for-the-badge&logo=linkedin&logoColor=E8C98A" alt="LinkedIn"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://medium.com/@sohammehra04">
-<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=medium&logoColor=E8C98A" height="32" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-080A0E?style=for-the-badge&logo=medium&logoColor=E8C98A" alt="Medium"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://github.com/soham04mehra">
-<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=github&logoColor=E8C98A" height="32" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-080A0E?style=for-the-badge&logo=github&logoColor=E8C98A" alt="GitHub"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/">
-<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=udemy&logoColor=E8C98A" height="32" alt="Udemy"/>
+<img src="https://img.shields.io/badge/Udemy-080A0E?style=for-the-badge&logo=udemy&logoColor=E8C98A" alt="Udemy"/>
 </a>
 
 </div>
@@ -133,7 +133,6 @@ A restaurant-focused AI system combining retrieval, conversational assistance, a
 
 <details>
 <summary><strong>Retrieval Engineering</strong></summary>
-<br/>
 
 Dense retrieval, sparse retrieval, hybrid search, reranking, chunking strategies, and retrieval evaluation.
 
@@ -141,7 +140,6 @@ Dense retrieval, sparse retrieval, hybrid search, reranking, chunking strategies
 
 <details>
 <summary><strong>Agentic AI</strong></summary>
-<br/>
 
 Stateful workflows, LangGraph, tool orchestration, structured execution, and multi-step reasoning.
 
@@ -149,7 +147,6 @@ Stateful workflows, LangGraph, tool orchestration, structured execution, and mul
 
 <details>
 <summary><strong>AI Reliability & Evaluation</strong></summary>
-<br/>
 
 RAG evaluation, failure analysis, observability, debugging, hallucination reduction, and system reliability.
 
@@ -157,7 +154,6 @@ RAG evaluation, failure analysis, observability, debugging, hallucination reduct
 
 <details>
 <summary><strong>AI Infrastructure</strong></summary>
-<br/>
 
 FastAPI, PostgreSQL, Docker, cloud deployment, CI/CD, and production-oriented AI architecture.
 
