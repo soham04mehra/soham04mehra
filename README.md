@@ -8,6 +8,9 @@
 <a href="https://www.linkedin.com/in/soham-mehra-b5360a375/">
   <img src="https://img.shields.io/badge/LinkedIn-080A0E?style=for-the-badge&logo=linkedin&logoColor=E8C98A" />
 </a>
+<a href="https://x.com/sssollk">
+  <img src="https://img.shields.io/badge/X-080A0E?style=for-the-badge&logo=x&logoColor=E8C98A" alt="X" />
+</a>
 <a href="https://medium.com/@sohammehra04">
   <img src="https://img.shields.io/badge/Medium-080A0E?style=for-the-badge&logo=medium&logoColor=E8C98A" />
 </a>
