@@ -13,7 +13,7 @@
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=01%20%20%20ABOUT&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080A0E&height=68&section=header&text=01%20%20%20ABOUT&fontSize=20&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 I'm a Computer Science undergraduate focused on building reliable AI systems, with an interest in the engineering behind retrieval, reasoning, evaluation, and deployment.
@@ -28,7 +28,7 @@ I enjoy understanding not just what an AI system can do, but also where it break
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=02%20%20%20TECHNICAL%20STACK&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080A0E&height=68&section=header&text=02%20%20%20TECHNICAL%20STACK&fontSize=20&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 **Languages**
@@ -65,7 +65,7 @@ I enjoy understanding not just what an AI system can do, but also where it break
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=03%20%20%20SELECTED%20PROJECTS&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080A0E&height=68&section=header&text=03%20%20%20SELECTED%20PROJECTS&fontSize=20&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 #### 01. Agentic SRE
@@ -124,7 +124,7 @@ A restaurant-focused AI system combining retrieval, conversational assistance, a
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=04%20%20%20AREAS%20OF%20EXPLORATION&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080A0E&height=68&section=header&text=04%20%20%20AREAS%20OF%20EXPLORATION&fontSize=20&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 <details>
@@ -162,7 +162,7 @@ FastAPI, PostgreSQL, Docker, cloud deployment, CI/CD, and production-oriented AI
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=05%20%20%20BEYOND%20THE%20CODE&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080A0E&height=68&section=header&text=05%20%20%20BEYOND%20THE%20CODE&fontSize=20&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 I also write about technology, learning, and ideas that shape how we understand the world.
