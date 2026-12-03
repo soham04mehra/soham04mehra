@@ -6,7 +6,13 @@
 
 <br/><br/>
 
-[LinkedIn](https://www.linkedin.com/in/soham-mehra-b5360a375/) &nbsp;·&nbsp; [Medium](https://medium.com/@sohammehra04) &nbsp;·&nbsp; [GitHub](https://github.com/soham04mehra) &nbsp;·&nbsp; [Udemy](https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/)
+<a href="https://www.linkedin.com/in/soham-mehra-b5360a375/"><img src="https://cdn.simpleicons.org/linkedin/E8C98A" height="22" alt="LinkedIn"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://medium.com/@sohammehra04"><img src="https://cdn.simpleicons.org/medium/E8C98A" height="22" alt="Medium"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/soham04mehra"><img src="https://cdn.simpleicons.org/github/E8C98A" height="22" alt="GitHub"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/"><img src="https://cdn.simpleicons.org/udemy/E8C98A" height="22" alt="Udemy"/></a>
 
 </div>
 
@@ -94,16 +100,6 @@ A RAG system built around ClinicalTrials.gov data, designed to improve retrieval
 - PostgreSQL full-text search combined with vector retrieval.
 - Reciprocal Rank Fusion (RRF) for merging retrieval results.
 - Evaluated on 250 chunks.
-
-**Evaluation results**
-
-| Metric | Score |
-|:--|--:|
-| Precision@5 | 1.000 |
-| MRR | 1.000 |
-| NDCG | 1.000 |
-
-Dense-only retrieval missed 72.3% of relevant results in the evaluation.
 
 ---
 
