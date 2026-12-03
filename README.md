@@ -11,9 +11,6 @@
 <a href="https://medium.com/@sohammehra04">
   <img src="https://img.shields.io/badge/Medium-080A0E?style=for-the-badge&logo=medium&logoColor=E8C98A" />
 </a>
-<a href="https://github.com/soham04mehra">
-  <img src="https://img.shields.io/badge/GitHub-080A0E?style=for-the-badge&logo=github&logoColor=E8C98A" />
-</a>
 <a href="https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/">
   <img src="https://img.shields.io/badge/Udemy_Certificate-080A0E?style=for-the-badge&logo=udemy&logoColor=E8C98A" />
 </a>
