@@ -13,9 +13,7 @@
 <br/>
 
 <div align="center">
-<sub>✦ ─────────────────── 01 ─────────────────── ✦</sub>
-
-### ABOUT
+<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=01%20%20%20ABOUT&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 I'm a Computer Science undergraduate focused on building reliable AI systems, with an interest in the engineering behind retrieval, reasoning, evaluation, and deployment.
@@ -30,9 +28,7 @@ I enjoy understanding not just what an AI system can do, but also where it break
 <br/>
 
 <div align="center">
-<sub>✦ ─────────────────── 02 ─────────────────── ✦</sub>
-
-### TECHNICAL STACK
+<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=02%20%20%20TECHNICAL%20STACK&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 **Languages**
@@ -69,12 +65,11 @@ I enjoy understanding not just what an AI system can do, but also where it break
 <br/>
 
 <div align="center">
-<sub>✦ ─────────────────── 03 ─────────────────── ✦</sub>
-
-### SELECTED PROJECTS
+<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=03%20%20%20SELECTED%20PROJECTS&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 #### 01. Agentic SRE
+
 **Agentic incident investigation and diagnosis**
 
 A LangGraph-based SRE workflow that investigates infrastructure incidents through a structured six-stage process:
@@ -90,6 +85,7 @@ A LangGraph-based SRE workflow that investigates infrastructure incidents throug
 ---
 
 #### 02. Clinical Trial Navigator
+
 **Hybrid retrieval system for clinical trial discovery**
 
 A RAG system built around ClinicalTrials.gov data, designed to improve retrieval quality through combined dense and lexical search.
@@ -102,7 +98,7 @@ A RAG system built around ClinicalTrials.gov data, designed to improve retrieval
 **Evaluation results**
 
 | Metric | Score |
-|:--|:--|
+|:--|--:|
 | Precision@5 | 1.000 |
 | MRR | 1.000 |
 | NDCG | 1.000 |
@@ -112,6 +108,7 @@ Dense-only retrieval missed 72.3% of relevant results in the evaluation.
 ---
 
 #### 03. Multi-Restaurant RAG Chatbot
+
 **Conversational restaurant ordering system**
 
 A restaurant-focused AI system combining retrieval, conversational assistance, and ordering workflows.
@@ -127,9 +124,7 @@ A restaurant-focused AI system combining retrieval, conversational assistance, a
 <br/>
 
 <div align="center">
-<sub>✦ ─────────────────── 04 ─────────────────── ✦</sub>
-
-### AREAS OF EXPLORATION
+<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=04%20%20%20AREAS%20OF%20EXPLORATION&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 <details>
@@ -167,9 +162,7 @@ FastAPI, PostgreSQL, Docker, cloud deployment, CI/CD, and production-oriented AI
 <br/>
 
 <div align="center">
-<sub>✦ ─────────────────── 05 ─────────────────── ✦</sub>
-
-### BEYOND THE CODE
+<img src="https://capsule-render.vercel.app/api?type=rect&color=151A24&height=75&section=header&text=05%20%20%20BEYOND%20THE%20CODE&fontSize=21&fontColor=E8C98A&fontAlign=50&fontAlignY=55" width="100%" />
 </div>
 
 I also write about technology, learning, and ideas that shape how we understand the world.
