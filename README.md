@@ -7,7 +7,7 @@
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/soham-mehra-b5360a375/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-080A0E?style=for-the-badge&logo=linkedin&logoColor=E8C98A" alt="LinkedIn"/>
 </a>
 &nbsp;
 <a href="https://medium.com/@sohammehra04">
