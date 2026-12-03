@@ -1,71 +1,146 @@
+
 <div align="center">
 
 # SOHAM MEHRA
 
-**AI SYSTEMS ENGINEER**  
-RAG · AGENTIC AI · GENERATIVE AI
-
-<br>
+`AI SYSTEMS ENGINEER` &nbsp;·&nbsp; `GENERATIVE AI` &nbsp;·&nbsp; `RAG`
 
 ### Building AI systems that get better with scrutiny.
 
-I work on the engineering around language models: how systems retrieve evidence,  
-assemble context, coordinate tools, and earn reliable outputs.
+I engineer the systems surrounding language models — retrieval, context, orchestration, evaluation, and reliability.
 
 <br>
 
-<a href="https://www.linkedin.com/in/soham-mehra-b5360a375/">LINKEDIN</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://medium.com/@sohammehra04">MEDIUM</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/">CERTIFICATE</a>
+[LINKEDIN](https://www.linkedin.com/in/soham-mehra-b5360a375/)
+&nbsp; · &nbsp;
+[MEDIUM](https://medium.com/@sohammehra04)
+&nbsp; · &nbsp;
+[CERTIFICATE](https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/)
 
-<br><br>
+<br>
 
-<img src="assets/information-pathways.svg" alt="Abstract information pathways connecting input, retrieval, context, reasoning, and evaluation" width="100%" />
+<img src="assets/ai-pipeline.gif" width="100%" alt="Animated AI information processing pipeline"/>
 
-<sub>INFORMATION ARCHITECTURE / RETRIEVAL → CONTEXT → REASONING → EVALUATION</sub>
+<sub>INPUT → RETRIEVAL → CONTEXT → REASONING → EVALUATION → OUTPUT</sub>
 
 </div>
 
 ---
 
-## 01 / Perspective
+<div align="center">
 
-B.Tech Computer Science Engineering (AI/ML) student at **VIT Bhopal**, focused on practical Generative AI and AI Systems Engineering.
+[01 / ABOUT](#01--about) ·
+[02 / ARCHITECTURE](#02--architecture) ·
+[03 / INTERESTS](#03--engineering-interests) ·
+[04 / STACK](#04--technical-stack) ·
+[05 / EXPLORING](#05--currently-exploring) ·
+[06 / WRITING](#06--writing)
 
-My work sits beyond the model call — across retrieval, context management, orchestration, evaluation, and reliability. I’m interested in understanding why systems fail, how to trace those failures, and how better engineering makes them more dependable.
-
-> Most people building with artificial intelligence focus on what a system can do.  
-> I am more interested in what makes it fail.
+</div>
 
 ---
 
-## 02 / Engineering interests
+## 01 / About
+
+**B.Tech Computer Science Engineering (AI/ML)**  
+VIT Bhopal
+
+My focus is practical Generative AI and AI Systems Engineering.
+
+I work on the engineering beyond the model call: retrieving relevant evidence, managing context, coordinating tools, evaluating outputs, and improving system reliability.
+
+> Most people building with artificial intelligence focus on what a system can do. I am more interested in what makes it fail.
+
+---
+
+## 02 / Architecture
+
+### 01 — Retrieval systems
+
+<sub>QUERY → MULTI-PATH RETRIEVAL → FUSION → RERANKING → GENERATION</sub>
+
+<img src="assets/retrieval-architecture.svg" width="100%" alt="Hybrid retrieval architecture showing dense and sparse retrieval, rank fusion, reranking, context assembly, and LLM generation"/>
+
+<details>
+<summary><strong>Explore the retrieval pipeline</strong></summary>
+
+| STAGE | FUNCTION |
+|---|---|
+| Query | Receive and process the user query |
+| Dense retrieval | Retrieve semantically relevant information |
+| Sparse retrieval | Match lexical relevance using BM25 |
+| RRF | Combine rankings from multiple retrievers |
+| Reranking | Refine candidate relevance |
+| Context | Assemble selected evidence |
+| Generation | Produce a grounded response |
+
+</details>
+
+### 02 — Agentic AI
+
+<sub>UNDERSTAND → PLAN → EXECUTE → OBSERVE → EVALUATE → REPORT</sub>
+
+<img src="assets/agentic-architecture.svg" width="100%" alt="Agentic workflow architecture showing understanding, planning, tool execution, observation, evaluation, and reporting"/>
+
+<details>
+<summary><strong>Explore the agentic workflow</strong></summary>
+
+| STAGE | FUNCTION |
+|---|---|
+| Understand | Interpret the task |
+| Plan | Determine the execution strategy |
+| Tool selection | Select the appropriate capability |
+| Execute | Perform the selected action |
+| Observe | Inspect the execution result |
+| Evaluate | Determine whether the objective was achieved |
+| Report | Communicate the outcome |
+
+</details>
+
+### 03 — AI reliability
+
+<sub>GROUND → EVALUATE → DETECT → DEBUG → IMPROVE</sub>
+
+<img src="assets/reliability-architecture.svg" width="100%" alt="AI reliability cycle showing grounding, evaluation, failure detection, debugging, and improvement"/>
+
+<details>
+<summary><strong>Explore reliability engineering</strong></summary>
+
+- **Grounding:** Connect generated outputs to retrieved evidence.
+- **Evaluation:** Measure retrieval and generation quality.
+- **Failure detection:** Identify incorrect or unsupported behavior.
+- **Debugging:** Trace failures to their underlying causes.
+- **Improvement:** Refine retrieval, context, orchestration, and system behavior.
+
+</details>
+
+---
+
+## 03 / Engineering Interests
 
 <details>
 <summary><strong>01 — Generative AI</strong></summary>
 
-RAG · Agentic AI · Agentic RAG · LLM Applications · Model Context Protocol
+RAG · Agentic AI · Agentic RAG · MCP · LLM Applications
 
 </details>
 
 <details>
-<summary><strong>02 — Retrieval systems</strong></summary>
+<summary><strong>02 — Retrieval Systems</strong></summary>
 
-Dense Retrieval · Sparse Retrieval · Hybrid Search · BM25 · Vector Search · Reciprocal Rank Fusion · Embeddings · Reranking
+Hybrid Search · Dense Retrieval · Sparse Retrieval · BM25 · Vector Search · RRF · FastEmbed · Embeddings · Reranking
 
 </details>
 
 <details>
-<summary><strong>03 — AI systems</strong></summary>
+<summary><strong>03 — AI Systems</strong></summary>
 
 Grounding · Evaluation · Reliability · Context Management · Tool Orchestration · Failure Analysis
 
 </details>
 
 <details>
-<summary><strong>04 — Backend engineering</strong></summary>
+<summary><strong>04 — Backend Engineering</strong></summary>
 
 Python · FastAPI · PostgreSQL · Supabase · Redis · Pydantic
 
@@ -73,63 +148,78 @@ Python · FastAPI · PostgreSQL · Supabase · Redis · Pydantic
 
 ---
 
-## 03 / Technical specification
+## 04 / Technical Stack
 
-| DOMAIN | TOOLING & CONCEPTS |
-|:--|:--|
-| **Languages** | Python · SQL |
-| **Generative AI** | LangChain · LangGraph · RAGAS · Gemini · Groq · OpenAI |
-| **Retrieval** | pgvector · PostgreSQL FTS · BM25 · RRF · FastEmbed · Hybrid Search |
-| **Backend** | FastAPI · PostgreSQL · Supabase · Redis · Pydantic |
-| **Infrastructure** | Docker · REST APIs · Deployment · CI/CD |
-
----
-
-## 04 / Current exploration
-
-A working list of areas I’m actively developing:
-
-- Advanced RAG and retrieval quality
-- Agentic workflows and MCP
-- Reranking and AI evaluation
-- Production AI systems and reliability
-- Docker, cloud deployment, and backend engineering
-- Data structures, algorithms, and software engineering fundamentals
+| CATEGORY | TECHNOLOGIES |
+|:---|:---|
+| LANGUAGES | Python · SQL |
+| GENERATIVE AI | LangChain · LangGraph · RAGAS · Gemini · Groq · OpenAI |
+| RETRIEVAL | pgvector · PostgreSQL FTS · BM25 · RRF · FastEmbed · Hybrid Search |
+| BACKEND | FastAPI · PostgreSQL · Supabase · Redis · Pydantic |
+| INFRASTRUCTURE | Docker · REST APIs · Deployment · CI/CD |
 
 ---
 
-## 05 / Activity
+## 05 / Currently Exploring
 
-<div align="center">
+<details>
+<summary><strong>01 — Advanced AI Engineering</strong></summary>
 
-<img src="https://ghchart.rshah.org/4F46E5/soham04mehra" alt="GitHub contribution activity for soham04mehra" width="100%" />
+- Advanced RAG
+- Agentic workflows
+- Model Context Protocol
+- Reranking
+- AI evaluation
 
-<sub>CONTRIBUTION HISTORY · SOURCE: GHCHART</sub>
+</details>
 
-</div>
+<details>
+<summary><strong>02 — Production Engineering</strong></summary>
+
+- Production AI systems
+- Docker
+- Cloud deployment
+- Backend engineering
+- CI/CD
+
+</details>
+
+<details>
+<summary><strong>03 — Computer Science Foundations</strong></summary>
+
+- Data structures and algorithms
+- Software engineering fundamentals
+
+</details>
 
 ---
 
 ## 06 / Writing
 
-**Notes on Generative AI, AI systems, and engineering.**
+**GENAI · AI SYSTEMS · ENGINEERING**
 
-[Explore my writing on Medium →](https://medium.com/@sohammehra04)
+Notes and explorations on building reliable AI systems.
+
+[READ ON MEDIUM →](https://medium.com/@sohammehra04)
 
 ---
 
 <div align="center">
 
-### CONNECT
+## CONNECT
 
-<a href="https://www.linkedin.com/in/soham-mehra-b5360a375/">LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://medium.com/@sohammehra04">Medium</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/">Udemy Certificate</a>
+[LinkedIn](https://www.linkedin.com/in/soham-mehra-b5360a375/)
+&nbsp; · &nbsp;
+[Medium](https://medium.com/@sohammehra04)
+&nbsp; · &nbsp;
+[Udemy Certificate](https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/)
 
 <br>
 
-<sub>VIT Bhopal · B.Tech CSE (AI/ML)</sub>
+<sub>VIT BHOPAL · B.TECH CSE (AI/ML)</sub>
+
+<br>
+
+<sub>RETRIEVAL / AGENTS / EVALUATION / RELIABILITY / DEBUGGING / DEPLOYMENT</sub>
 
 </div>
