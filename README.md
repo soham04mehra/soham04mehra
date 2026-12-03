@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Soham Mehra — AI Systems, Generative AI and RAG"/>
+<img src="https://raw.githubusercontent.com/soham04mehra/soham04mehra/main/assets/hero-obsidian.svg" width="100%" alt="Soham Mehra — AI Systems, Generative AI and RAG"/>
 
 <br/>
 
@@ -39,7 +39,7 @@ CURRENT INTERESTS
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,sql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark" />
 
 <br/><br/>
 
@@ -105,11 +105,7 @@ REPORT
 
 **Technologies:** Python · LangGraph · Supabase · LLMs
 
-<div align="left">
-
 [Live Project ↗](https://agentic-sre.vercel.app/)
-
-</div>
 
 ---
 
@@ -154,11 +150,7 @@ A restaurant-focused application combining conversational AI with restaurant ope
 
 **Technologies:** Python · RAG · PostgreSQL · pgvector · Redis · Groq · Gemini
 
-<div align="left">
-
 [Live Project ↗](https://restaurant-cb-os.vercel.app/)
-
-</div>
 
 ---
 
