@@ -1,232 +1,190 @@
 
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/soham04mehra/soham04mehra/main/assets/hero-obsidian.svg" width="100%" alt="Soham Mehra — AI Systems, Generative AI and RAG"/>
 
+<br/><br/>
+
+[LinkedIn](https://www.linkedin.com/in/soham-mehra-b5360a375/) &nbsp;·&nbsp; [Medium](https://medium.com/@sohammehra04) &nbsp;·&nbsp; [GitHub](https://github.com/soham04mehra) &nbsp;·&nbsp; [Udemy](https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/)
+
+</div>
+
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-mehra-b5360a375/)
-[![Medium](https://img.shields.io/badge/Medium-Read%20Articles-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@sohammehra04)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/soham04mehra)
-[![Udemy](https://img.shields.io/badge/Udemy-Certification-A435F0?style=flat-square&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/)
+<div align="center">
+<sub>✦ ─────────────────── 01 ─────────────────── ✦</sub>
 
+### ABOUT
 </div>
 
----
+I'm a Computer Science undergraduate focused on building reliable AI systems, with an interest in the engineering behind retrieval, reasoning, evaluation, and deployment.
 
-## / 01 — ABOUT
+I enjoy understanding not just what an AI system can do, but also where it breaks, why it breaks, and how to make it more dependable.
 
-I'm **Soham Mehra**, a Computer Science student specializing in AI & ML, interested in building reliable AI systems.
+- Building retrieval-augmented generation systems
+- Developing agentic workflows with structured execution
+- Evaluating retrieval quality and LLM outputs
+- Exploring reliability, debugging, and AI system design
 
-My focus is on the engineering behind intelligent applications: how information is retrieved, how agents make decisions, how systems are evaluated, and how failures can be identified and corrected.
-
-I enjoy working across the AI engineering lifecycle — from experimentation and retrieval design to backend development and deployment.
-
-```text
-CURRENT INTERESTS
-
-01 / Retrieval systems       — Hybrid search, ranking, context
-02 / Agentic systems         — Workflows, orchestration, tools
-03 / AI evaluation           — Testing, metrics, failure analysis
-04 / System reliability      — Debugging, observability, guardrails
-```
-
----
-
-## / 02 — TECHNICAL STACK
+<br/>
 
 <div align="center">
+<sub>✦ ─────────────────── 02 ─────────────────── ✦</sub>
 
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark" />
-
-<br/><br/>
-
-**AI / MACHINE LEARNING**
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAGAS-6C5CE7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Embeddings-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/BM25-334155?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hybrid_Search-0E7490?style=flat-square"/>
-
-<br/><br/>
-
-**BACKEND & DATA**
-
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,redis,docker&theme=dark" />
-
-<br/><br/>
-
-**MODELS & PLATFORMS**
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-
+### TECHNICAL STACK
 </div>
 
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-151A24?style=flat-square&logo=python&logoColor=E8C98A)
+
+**AI / Machine Learning**
+
+![LangChain](https://img.shields.io/badge/LangChain-151A24?style=flat-square&logo=chainlink&logoColor=E8C98A)
+![LangGraph](https://img.shields.io/badge/LangGraph-151A24?style=flat-square&logo=graphql&logoColor=E8C98A)
+![RAG](https://img.shields.io/badge/RAG-151A24?style=flat-square&logoColor=E8C98A)
+![RAGAS](https://img.shields.io/badge/RAGAS-151A24?style=flat-square&logoColor=E8C98A)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-151A24?style=flat-square&logo=huggingface&logoColor=E8C98A)
+![Embeddings](https://img.shields.io/badge/Embeddings-151A24?style=flat-square&logoColor=E8C98A)
+![BM25](https://img.shields.io/badge/BM25-151A24?style=flat-square&logoColor=E8C98A)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-151A24?style=flat-square&logoColor=E8C98A)
+
+**Backend / Infrastructure**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-151A24?style=flat-square&logo=fastapi&logoColor=E8C98A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151A24?style=flat-square&logo=postgresql&logoColor=E8C98A)
+![Supabase](https://img.shields.io/badge/Supabase-151A24?style=flat-square&logo=supabase&logoColor=E8C98A)
+![Redis](https://img.shields.io/badge/Redis-151A24?style=flat-square&logo=redis&logoColor=E8C98A)
+![Docker](https://img.shields.io/badge/Docker-151A24?style=flat-square&logo=docker&logoColor=E8C98A)
+
+**Platforms / Tools**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-151A24?style=flat-square&logo=openai&logoColor=E8C98A)
+![Gemini](https://img.shields.io/badge/Gemini-151A24?style=flat-square&logo=googlegemini&logoColor=E8C98A)
+![Groq](https://img.shields.io/badge/Groq-151A24?style=flat-square&logoColor=E8C98A)
+![AWS](https://img.shields.io/badge/AWS-151A24?style=flat-square&logo=amazonaws&logoColor=E8C98A)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-151A24?style=flat-square&logo=githubactions&logoColor=E8C98A)
+
+<br/>
+
+<div align="center">
+<sub>✦ ─────────────────── 03 ─────────────────── ✦</sub>
+
+### SELECTED PROJECTS
+</div>
+
+#### 01. Agentic SRE
+**Agentic incident investigation and diagnosis**
+
+A LangGraph-based SRE workflow that investigates infrastructure incidents through a structured six-stage process:
+
+`Understand → Plan → Execute → Observe → Evaluate → Report`
+
+- Uses specialized workflow stages for systematic incident analysis.
+- Supports scenarios such as database connection pool exhaustion, bad deployments, memory leaks, and downstream timeouts.
+- Uses Supabase for persistent incident summaries and embeddings.
+
+[Live Project](https://agentic-sre.vercel.app/)
+
 ---
 
-## / 03 — SELECTED PROJECTS
+#### 02. Clinical Trial Navigator
+**Hybrid retrieval system for clinical trial discovery**
 
-### 01. Agentic SRE
+A RAG system built around ClinicalTrials.gov data, designed to improve retrieval quality through combined dense and lexical search.
 
-**AI-assisted incident investigation and system diagnosis**
+- Five-section document chunking strategy.
+- PostgreSQL full-text search combined with vector retrieval.
+- Reciprocal Rank Fusion (RRF) for merging retrieval results.
+- Evaluated on 250 chunks.
 
-An agentic workflow designed to investigate infrastructure incidents, understand symptoms, plan diagnostic actions, observe results, and generate reports.
+**Evaluation results**
 
-**Architecture**
-
-```text
-UNDERSTAND
-    ↓
-PLAN
-    ↓
-EXECUTE
-    ↓
-OBSERVE
-    ↓
-EVALUATE
-    ↓
-REPORT
-```
-
-- Built using LangGraph with a six-stage workflow.
-- Explores scenarios such as database connection exhaustion, bad deployments, memory leaks, and downstream timeouts.
-- Uses Supabase for storing investigation summaries and embeddings.
-- Focuses on structured diagnosis rather than blind automated remediation.
-
-**Technologies:** Python · LangGraph · Supabase · LLMs
-
-[Live Project ↗](https://agentic-sre.vercel.app/)
-
----
-
-### 02. Clinical Trial Navigator
-
-**Hybrid retrieval and evaluation for clinical trial discovery**
-
-A retrieval system designed to improve the discovery of relevant clinical trials using structured document processing and hybrid search.
-
-- Processes clinical trial information from ClinicalTrials.gov.
-- Uses five-section chunking for document organization.
-- Combines dense retrieval and PostgreSQL full-text search.
-- Implements Reciprocal Rank Fusion (RRF) to combine retrieval results.
-- Evaluates retrieval quality using Precision@5, MRR, and NDCG.
-
-**Evaluation snapshot**
-
-| Metric | Result |
-|:--|--:|
+| Metric | Score |
+|:--|:--|
 | Precision@5 | 1.000 |
 | MRR | 1.000 |
 | NDCG | 1.000 |
-| Evaluation corpus | 250 chunks |
 
-Dense-only retrieval missed 72.3% of the relevant results identified in the comparison evaluation, motivating the hybrid retrieval approach.
-
-**Technologies:** Python · PostgreSQL · pgvector · BM25 · RRF · FastEmbed
+Dense-only retrieval missed 72.3% of relevant results in the evaluation.
 
 ---
 
-### 03. Multi-Restaurant RAG Chatbot
+#### 03. Multi-Restaurant RAG Chatbot
+**Conversational restaurant ordering system**
 
-**Conversational ordering and restaurant intelligence**
+A restaurant-focused AI system combining retrieval, conversational assistance, and ordering workflows.
 
-A restaurant-focused application combining conversational AI with restaurant operations and QR-based ordering.
+- PostgreSQL, pgvector, and full-text search.
+- Groq-powered LLM with Gemini fallback.
+- Redis integration.
+- QR-based ordering workflows.
+- Allergy-aware responses for ingredients such as peanuts and milk.
 
-- Developed the AI chatbot and retrieval functionality.
-- Uses PostgreSQL with pgvector and full-text search.
-- Integrates Groq-hosted LLMs with Gemini fallback.
-- Uses Redis for caching.
-- Supports menu queries, ordering workflows, and allergy-related questions.
-
-**Technologies:** Python · RAG · PostgreSQL · pgvector · Redis · Groq · Gemini
-
-[Live Project ↗](https://restaurant-cb-os.vercel.app/)
-
----
-
-## / 04 — WHAT I'M EXPLORING
-
-<details>
-<summary><b>01 / Retrieval Engineering</b></summary>
-
-- Dense and sparse retrieval
-- Hybrid search architectures
-- Embedding models and similarity search
-- Reciprocal Rank Fusion
-- Reranking and retrieval evaluation
-- Context construction and chunking strategies
-
-</details>
-
-<details>
-<summary><b>02 / Agentic AI</b></summary>
-
-- LangGraph workflows
-- Tool calling and structured outputs
-- State management
-- Agent execution and control flow
-- Failure handling and workflow evaluation
-
-</details>
-
-<details>
-<summary><b>03 / AI Reliability & Evaluation</b></summary>
-
-- RAG evaluation with RAGAS
-- Retrieval quality metrics
-- Hallucination analysis
-- Guardrails and validation
-- Debugging and failure analysis
-- Testing AI workflows
-
-</details>
-
-<details>
-<summary><b>04 / AI Infrastructure</b></summary>
-
-- FastAPI backend development
-- PostgreSQL and vector databases
-- Redis and caching
-- Docker and containerization
-- AWS fundamentals
-- CI/CD and deployment workflows
-
-</details>
-
----
-
-## / 05 — BEYOND THE CODE
-
-I also enjoy exploring ideas around technology, engineering, and how complex systems behave.
-
-I occasionally write about what I learn, the problems I encounter, and the engineering decisions behind my projects.
-
-<div align="center">
-
-[**Read my writing on Medium ↗**](https://medium.com/@sohammehra04)
+[Live Project](https://restaurant-cb-os.vercel.app/)
 
 <br/>
 
-<sub>BUILD · QUESTION · EVALUATE · IMPROVE</sub>
+<div align="center">
+<sub>✦ ─────────────────── 04 ─────────────────── ✦</sub>
 
+### AREAS OF EXPLORATION
 </div>
 
----
+<details>
+<summary><strong>Retrieval Engineering</strong></summary>
+<br/>
+
+Dense retrieval, sparse retrieval, hybrid search, reranking, chunking strategies, and retrieval evaluation.
+
+</details>
+
+<details>
+<summary><strong>Agentic AI</strong></summary>
+<br/>
+
+Stateful workflows, LangGraph, tool orchestration, structured execution, and multi-step reasoning.
+
+</details>
+
+<details>
+<summary><strong>AI Reliability & Evaluation</strong></summary>
+<br/>
+
+RAG evaluation, failure analysis, observability, debugging, hallucination reduction, and system reliability.
+
+</details>
+
+<details>
+<summary><strong>AI Infrastructure</strong></summary>
+<br/>
+
+FastAPI, PostgreSQL, Docker, cloud deployment, CI/CD, and production-oriented AI architecture.
+
+</details>
+
+<br/>
+
+<div align="center">
+<sub>✦ ─────────────────── 05 ─────────────────── ✦</sub>
+
+### BEYOND THE CODE
+</div>
+
+I also write about technology, learning, and ideas that shape how we understand the world.
+
+[Read my articles on Medium](https://medium.com/@sohammehra04)
+
+<br/>
 
 <div align="center">
 
-### Building AI systems that get better with scrutiny.
+✦
 
-<sub>SOHAM MEHRA · AI / ML · GENERATIVE AI</sub>
+**Building AI systems that get better with scrutiny.**
+
+<sub>SOHAM MEHRA · AI SYSTEMS · GENERATIVE AI</sub>
 
 </div>
+
