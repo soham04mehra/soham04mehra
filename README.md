@@ -20,7 +20,9 @@
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080A0E,50:E8C98A,100:080A0E&height=2&section=header" width="100%" />
+</div>
 
 ## ABOUT
 
@@ -33,7 +35,9 @@ My work revolves around the engineering behind intelligent applications — how 
 - **Evaluation** — Measuring retrieval quality and system behaviour.
 - **Reliability** — Investigating failure points and making AI applications more dependable.
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080A0E,50:E8C98A,100:080A0E&height=2&section=header" width="100%" />
+</div>
 
 ## TECHNICAL STACK
 
@@ -125,7 +129,9 @@ My work revolves around the engineering behind intelligent applications — how 
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080A0E,50:E8C98A,100:080A0E&height=2&section=header" width="100%" />
+</div>
 
 ## SELECTED PROJECTS
 
@@ -173,7 +179,9 @@ A restaurant-focused conversational system connecting menu discovery, ordering, 
 </a>
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080A0E,50:E8C98A,100:080A0E&height=2&section=header" width="100%" />
+</div>
 
 ## AREAS OF EXPLORATION
 
@@ -213,7 +221,9 @@ Automated testing, integration, and deployment pipelines.
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080A0E,50:E8C98A,100:080A0E&height=2&section=header" width="100%" />
+</div>
 
 ## BEYOND THE CODE
 
@@ -232,22 +242,5 @@ I write about technology, engineering, and the ideas behind the systems we build
 <a href="https://medium.com/@sohammehra04">
   <strong>EXPLORE MY WRITING ↗</strong>
 </a>
-
-</div>
-
----
-
-<div align="center">
-
-<br/>
-
-**Building AI systems that get better with scrutiny.**
-
-<br/>
-
-<sub>SOHAM MEHRA &nbsp;·&nbsp; AI SYSTEMS &nbsp;·&nbsp; GENERATIVE AI</sub>
-
-<br/><br/>
-
 
 </div>
