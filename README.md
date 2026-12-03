@@ -6,13 +6,21 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/soham-mehra-b5360a375/"><img src="https://cdn.simpleicons.org/linkedin/E8C98A" height="22" alt="LinkedIn"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://medium.com/@sohammehra04"><img src="https://cdn.simpleicons.org/medium/E8C98A" height="22" alt="Medium"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/soham04mehra"><img src="https://cdn.simpleicons.org/github/E8C98A" height="22" alt="GitHub"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/"><img src="https://cdn.simpleicons.org/udemy/E8C98A" height="22" alt="Udemy"/></a>
+<a href="https://www.linkedin.com/in/soham-mehra-b5360a375/">
+<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=linkedin&logoColor=E8C98A" height="32" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://medium.com/@sohammehra04">
+<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=medium&logoColor=E8C98A" height="32" alt="Medium"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/soham04mehra">
+<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=github&logoColor=E8C98A" height="32" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.udemy.com/certificate/UC-c31d3e33-d0e5-4b66-af99-061ef8241433/">
+<img src="https://img.shields.io/badge/-%20-080A0E?style=for-the-badge&logo=udemy&logoColor=E8C98A" height="32" alt="Udemy"/>
+</a>
 
 </div>
 
