@@ -244,3 +244,5 @@ I write about technology, engineering, and the ideas behind the systems we build
 </a>
 
 </div>
+
+<img src="https://git-safari.vercel.app/api?username=soham04mehra&creature=giraffe" width="240" alt="GitHub Giraffe" />
